@@ -1,5 +1,5 @@
 # System Configuration: Windows
-These configurations steps need only be done once per development system.
+These configuration steps need only be done once per development system.
 
 ## Windows Configuration
 
