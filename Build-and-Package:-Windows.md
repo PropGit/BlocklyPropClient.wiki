@@ -1,5 +1,5 @@
 # Building & Packaging
-These steps need to be performed 
+These steps need to be performed on the [pre-configured development system]() every time a new installation package is desired.
 
 ## Windows Building & Packaging
 
