@@ -14,6 +14,6 @@ These steps need only be done once per development system used.
 * Macintosh
 
 ## Building & Packaging
-These steps need to be performed on the pre-configured development system every time a new installation package is desired
+These steps need to be performed on the pre-configured development system every time a new installation package is desired.
 * Windows
 * Macintosh
