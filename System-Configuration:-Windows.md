@@ -5,9 +5,10 @@ These configuration steps need only be done once per development system.
 
   * __IMPORTANT:__ Don't use _McAfee_ (or possibly any anti-virus) on build system - it prevents proper builds of BlocklyPropClient installer
   * Install _Git_
-  * Install _Python v2.7.12_ 64-bit / 32-bit (as appropriate)
+  * Install _Python v2.7.12_ 32-bit / 64-bit (as appropriate)
     * [https://www.python.org/downloads/release/python-2712/](https://www.python.org/downloads/release/python-2712/)
     * Use standard destination
+    * NOTE: 32-bit and 64-bit versions need to be built on the corresponding OS - there appears to be no way to build both from a single OS.
   * Install _PyCharm v2016.2.3_ - Community Edition - this is convienent for package installation
     * [https://confluence.jetbrains.com/display/PYH/Previous+PyCharm+Releases](https://confluence.jetbrains.com/display/PYH/Previous+PyCharm+Releases)
     * Check option to create desktop shortcut
