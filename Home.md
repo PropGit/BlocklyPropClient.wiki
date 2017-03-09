@@ -25,8 +25,8 @@ You will first have to install some python dependencies before you can run Block
 * pyserial
 * cherrypy
 
-These can all be installed using the auto-installer by running the following command from the terminal: ```python InstallDependencies.py```
+These can all be installed using the auto-installer by running the following command from the terminal: ```$ python InstallDependencies.py```
 
-Then execute: ```python BlocklyPropClient.py```
+Then execute: ```$ python BlocklyPropClient.py```
 
 
