@@ -29,4 +29,5 @@ These can all be installed using the auto-installer by running the following com
 
 Then execute: ```$ python BlocklyPropClient.py```
 
-
+## Developers
+If you are a developer or advanced user, visit the [Developers section](https://github.com/PropGit/BlocklyPropClient/wiki/Developers) for instructions and configuring a development system and building and packaging the BlocklyPropClient.
