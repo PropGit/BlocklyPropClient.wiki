@@ -1,5 +1,5 @@
 # System Configuration: Macintosh
-These configuration steps need only be done once per development system.
+These configuration steps need only be done once per development system.  Once done, follow the [Build and Package steps](https://github.com/PropGit/BlocklyPropClient/wiki/Build-and-Package:-Macintosh).
 
 ## Macintosh Configuration
 
@@ -35,3 +35,5 @@ These configuration steps need only be done once per development system.
   * Deactivate the _Virtual Environment..._
     * _(VPython)$ deactivate_
       * The "(VPython)" prefix will now disappear from your command-line
+## Build and Package
+After configuration (above), follow the [Build and Package steps](https://github.com/PropGit/BlocklyPropClient/wiki/Build-and-Package:-Macintosh).
