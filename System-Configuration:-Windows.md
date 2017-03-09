@@ -44,5 +44,6 @@ These configuration steps need only be done once per development system.  Once d
     * Check _Install Inno Setup Preprocessor_ option
     * Check _Create a desktop shortcut_ option
     * If you chose to run Inno Setup, just close the _Open_ dialog for now
+
 ## Build and Package
 After configuration (above), follow the [Build and Package steps](https://github.com/PropGit/BlocklyPropClient/wiki/Build-and-Package:-Windows).
