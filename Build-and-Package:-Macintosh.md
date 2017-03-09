@@ -12,7 +12,7 @@ These steps need to be performed on a [pre-configured development system](https:
   * Build BlocklyPropClient
     * (VPython)$ PyInstaller BlocklyPropClient.macos.spec
       * This builds and stores the application bundle in the ./dist subfolder as BlocklyPropClient.app
-      * See BlocklyPropClient.macos.spec Details (below) for more information
+      * See [BlocklyPropClient.macos.spec Details](https://github.com/PropGit/BlocklyPropClient/wiki/BlocklyPropClient.macos.spec-Creation-Details) for more information
   * Sign and Package BlocklyPropClient (requires signing certificate in Mac's KeyChain)
     * Navigate to the package folder
       * cd package
